@@ -13,4 +13,5 @@ serT 使用的芯片是ESP8285(ESP8266), 支持以下三种配网方式:
 说明:
 
 3. 烧写配置文件
-见配置文件
+见配置文件[sert配置文件说明](https://github.com/coffeerr2004001/serT/wiki/serT-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E8%AF%B4%E6%98%8E)
+
