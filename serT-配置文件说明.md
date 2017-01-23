@@ -26,7 +26,7 @@ serT 需要连接wifi路由器, 及mqtt服务器, 以完成传输功能,另外�
 "mqtt_password":"[password]"
 用以设置mqtt服务器的用户名密码, 用以连接加密的mqtt服务器.以上两个配置需要成对出现.
 
-一个完整的config.json配置文件:
+一个完整的config.json配置文件(服务器仅做示例,可能连不上):
 
 ```json
 {
