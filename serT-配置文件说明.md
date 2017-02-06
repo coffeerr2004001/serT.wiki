@@ -17,10 +17,13 @@ serT 需要连接wifi路由器, 及mqtt服务器, 以完成传输功能,另外�
 "mqtt_server",和"mqtt_port"标记使用的mqtt服务器.
 
 除了以上字段外, 以下字段为可选:
+`
     "ap_ssdi":"[ssid]"
     "ap_password":"[password]"
+`
 用于设备写入wifi路由器设置, 当设备无法使用smartconfig设置或者airkiss设置时, 可以在配置文件中预写入wifi路由器用户名和密码,
 写入后设备便不能通过按键进入配置模式.以上两个配置需要成对出现.
+
 
 `
     "mqtt_username":"[user]"
