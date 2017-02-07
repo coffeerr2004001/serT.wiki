@@ -12,3 +12,5 @@ serT 固件烧写
 
 
 2. 使用serProg 软件.
+
+[serProg项目](https://github.com/coffeerr2004001/serProg)
