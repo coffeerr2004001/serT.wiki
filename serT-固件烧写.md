@@ -7,6 +7,7 @@ serT 固件烧写
   [esp flash 工具连接](https://espressif.com/en/support/download/other-tools?keys=&field_type_tid%5B%5D=14&field_type_tid%5B%5D=52)
 
 地址配置:
+
 ![Flash map](http://i216.photobucket.com/albums/cc215/coffeerr2004001/pp.jpg)
 
 
