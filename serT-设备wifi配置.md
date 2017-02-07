@@ -5,8 +5,11 @@ serT 使用的芯片是ESP8285(ESP8266), 支持以下三种配网方式:
 1. smartConfig(推荐,配置成功率高)
 步骤1. 长按键,等待白色指示灯闪烁(双闪),松开按键, 设备立即重启,进入配网模式.
 步骤2. 使用手机app,使得设备加入wifi网络.
+
 手机app:
+
 [esp8266 smartconfig, 安卓](https://play.google.com/store/apps/details?id=com.cmmakerclub.iot.esptouch)
+
 [esp touch, 安卓 ios, 开源](https://espressif.com/en/support/download/apks)
 
 2. 微信airkiss
