@@ -11,6 +11,7 @@ serT 固件烧写
 ![Flash map](http://i216.photobucket.com/albums/cc215/coffeerr2004001/pp.jpg)
 
 
+
 2. 使用serProg 软件.
 
   [serProg项目](https://github.com/coffeerr2004001/serProg)
